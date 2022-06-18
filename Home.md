@@ -8,5 +8,5 @@ The main idea is to see what I can do with NPCs that make their own plans to pur
 
 For more information, I will have to write about:
 * [The history of the project](https://github.com/BrianPansky/Unity-Simulation-Game/wiki/History-of-the-project)
-* Documentation
+* [Documentation](https://github.com/BrianPansky/Unity-Simulation-Game/wiki/Documentation)
 * Possible future of the project
