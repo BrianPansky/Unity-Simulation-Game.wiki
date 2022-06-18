@@ -17,8 +17,8 @@ output:
 what this function does:
 * initializes variables
 * calls the following functions to do the bulk of the work:
-* * actionFindingPhase
-* * thePrereqPhase
+* * [actionFindingPhase](https://github.com/BrianPansky/Unity-Simulation-Game/wiki/actionFindingPhase)
+* * [thePrereqPhase](https://github.com/BrianPansky/Unity-Simulation-Game/wiki/thePrereqPhase)
 * * quantitiesPhase
 * * mergingPhase
 * checks after each phase if it was successful or not before moving on (except the merging phase, which cannot fail)
