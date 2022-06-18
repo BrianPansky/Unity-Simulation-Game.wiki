@@ -1,4 +1,4 @@
-Breif overview of the development of this project:
+Breif overview of the development [though not much about the content] of this project:
 * i think the basic idea was forming in early 2019 or late 2018
 * in March 2019, i started the first test code in Python (the language I was first trained with).  this involved three locations [a home, a store, and a workplace], and i was able to get the NPCs to travel between these locations in a cycle based on how they fit into the plan to accomplish the goal of satisfying their own "hunger".  this was rendered as 2d squares and such, in pygame, with esper
 * in summer 2019, i experimented around with Unreal Engine 4, and converted my code from Python in to C++.  This was the first time i had ever written in C++, and i was able to get the code working with printouts.  I tried and tested some tutorials on youtube, and was able to get some of them [with C++ scripts] working in UE4.  however, i was never able to get my own translated project working in Unreal Engine 4 (despite trying to find help online, including the documentation).  i soon gave up
@@ -9,3 +9,4 @@ Breif overview of the development of this project:
 * in August 2020, my work on the project was at a rapid pace.  I had also applied for a coding bootcamp, and been accepted into it after group and individual interviews.  then i suffered from carpal tunnel.  both the project and the bootcamp were put on hold for months.
 * in March 2021, i began working on the project again.  work was also interrupted as i began taking more university courses for the rest of the year
 * in early 2022, i no longer had university classes, and was able to work on the project much more, once again.
+* in June 2022, i finally decided i had to learn to back the project up on github before continuing much further
