@@ -1,5 +1,7 @@
 Welcome to the Unity-Simulation-Game wiki!
 
+I'm going to move the wiki over to [here](https://brian-panskys-simulation-game.fandom.com/wiki/Brian_Pansky%27s_Simulation_Game_Wiki), because the user interface is a bit better.
+
 This is a project I've worked on for years.  It's mostly for fun, it's been my main hobby during much of that time.
 
 This project has a basically unlimited scope.
