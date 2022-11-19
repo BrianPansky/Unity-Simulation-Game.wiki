@@ -9,6 +9,7 @@ Of the three, The Hulk game I think showed the most promise for what i’m after
 Success that i can use:
 * Open world
 * Intermittent, the survival mode could start and stop
+
 Reasons for failure:
 * Too easy of a final stage
 * With skill, you regain health i think and become invincible
