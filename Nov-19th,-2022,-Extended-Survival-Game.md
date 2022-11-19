@@ -1,4 +1,4 @@
-
+Might, for the first time ever, have some kind of framework for my game that could work.  Previous frameworks were a vague “open world” idea, and i tried to build that with a “first person RTS” idea.  The problem is that i have no interest in playing it like an RTS, i never imagine that kind of gameplay when i imagine the often vague game i want.
 
 # In a nutshell
 
@@ -41,8 +41,6 @@ Diffuse and extended survival play:
 
 
 # More Background
-Might, for the first time ever, have some kind of framework for my game that could work.  Previous frameworks were a vague “open world” idea, and i tried to build that with a “first person RTS” idea.  The problem is that i have no interest in playing it like an RTS, i never imagine that kind of gameplay when i imagine the often vague game i want.
-
 I had thought about “play” previously, and more recently as the concept came up in a Sociology of Health course I’m taking, of all places.  The difference between “a game” and “play”, that is.  Play is spontaneous and voluntary, a “game” has a goal and is compelled by that purpose.  I very much want to avoid "grind" and stick closer to "play".
 
 I have previously thought of perfect dark and gears of war horde as fairly play oriented.  Sure, you have goals like survival, but there’s plenty of play available.  With an “extended survival mode”, this can become even more diffuse and allow for even more play.  Pure play would also always be very limited and short-term, chaotic frenzy fun.  Couldn’t go past racing or shooters.  So perhaps i want a mix.  Hmm, but racing and shooters have goals, not play either.  So bad examples?  Anyways.  There will be room, and hopefully FAR less rigid and one-track of goals.  So it should be fine enough i figure.
