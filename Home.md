@@ -1,6 +1,6 @@
 Welcome to the Unity-Simulation-Game wiki!
 
-I'm going to move the wiki over to [here](https://brian-panskys-simulation-game.fandom.com/wiki/Brian_Pansky%27s_Simulation_Game_Wiki), because the user interface is a bit better.
+I'm going to move the wiki over to [here](https://brian-panskys-simulation-game.fandom.com/wiki/Brian_Pansky%27s_Simulation_Game_Wiki), because the user interface is a bit better. (that link is currently not working, has that wiki been shut down due to inactivity already?)
 
 This is a project I've worked on for years.  It's mostly for fun, it's been my main hobby during much of that time.
 
@@ -12,3 +12,5 @@ For more information, I will have to write about:
 * [The history of the project](https://github.com/BrianPansky/Unity-Simulation-Game/wiki/History-of-the-project)
 * [Documentation](https://github.com/BrianPansky/Unity-Simulation-Game/wiki/Documentation)
 * Possible future of the project
+* * [Nov 19th, 2022, Extended Survival Game](https://github.com/BrianPansky/Unity-Simulation-Game/wiki/Nov-19th,-2022,-Extended-Survival-Game)
+
